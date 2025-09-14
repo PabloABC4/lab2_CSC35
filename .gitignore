@@ -1,0 +1,41 @@
+# Executáveis
+server
+client
+*.exe
+*.out
+
+# Arquivos objeto
+*.o
+*.obj
+
+# Arquivos de depuração
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Arquivos temporários
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Arquivos de compilação
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Arquivos de log
+*.log
+
+# Core dumps
+core
+core.*
