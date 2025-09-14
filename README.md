@@ -19,10 +19,10 @@ O projeto consiste em:
 
 ```bash
 # Compilar o servidor
-gcc -o server Server.c -lpthread
+gcc -pthread Server.c -o server
 
 # Compilar o cliente
-gcc -o client Client.c
+gcc Client.c -o client
 ```
 
 ## Como Executar
